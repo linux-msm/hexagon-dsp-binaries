@@ -43,7 +43,9 @@ Status: Redistributable
 
 --------------------------------------------------------------------------
 Dir: hawi/Qualcomm/Hawi-MTP/CDSP.HT.3.6-00501.6-HAWI-1
+Dir: hawi/Qualcomm/Hawi-MTP/CDSP.HT.3.6-00670.2-HAWI-1
 Dir: hawi/Qualcomm/Hawi-MTP/LPAIDSP.HT.1.6-00701.4-HAWI-3
+Dir: hawi/Qualcomm/Hawi-MTP/LPAIDSP.HT.1.6-00962.8-HAWI-1
 Device: Qualcomm Technologies, Inc. Hawi MTP
 Licence: LICENSE.qcom-2
 Status: Redistributable

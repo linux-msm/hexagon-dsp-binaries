@@ -35,8 +35,8 @@ Install: glymur/Qualcomm/Glymur-CRD	cdsp	CDSP.HT.3.3-00315-GLYMUR-1
 
 # HAWI MTP
 Machine: hawi/Qualcomm/Hawi-MTP	Qualcomm Technologies, Inc. Hawi MTP
-Install: hawi/Qualcomm/Hawi-MTP	adsp	LPAIDSP.HT.1.6-00701.4-HAWI-3
-Install: hawi/Qualcomm/Hawi-MTP	cdsp	CDSP.HT.3.6-00501.6-HAWI-1
+Install: hawi/Qualcomm/Hawi-MTP	adsp	LPAIDSP.HT.1.6-00962.8-HAWI-1
+Install: hawi/Qualcomm/Hawi-MTP	cdsp	CDSP.HT.3.6-00670.2-HAWI-1
 
 # KAANAPALI MTP
 Machine: kaanapali/Qualcomm/Kaanapali-MTP	Qualcomm Technologies, Inc. Kaanapali MTP
