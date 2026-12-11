@@ -55,7 +55,7 @@ Reuse: mahua/Qualcomm/Mahua-CRD	cdsp	glymur/Qualcomm/Glymur-CRD
 
 # MAILI MTP
 Machine: maili/Qualcomm/Maili-MTP	Qualcomm Technologies, Inc. Maili MTP
-Install: maili/Qualcomm/Maili-MTP	adsp	LPAIDSP.HT.1.6-00701.4-HAWI-3
+Install: maili/Qualcomm/Maili-MTP	adsp	LPAIDSP.HT.1.6-00962.8-HAWI-1
 Reuse: maili/Qualcomm/Maili-MTP	cdsp	hawi/Qualcomm/Hawi-MTP
 
 # IQ10 RRD
