@@ -23,6 +23,16 @@ Machine: eliza/Qualcomm/Eliza-CQS-EVK	Qualcomm Technologies, Inc. Eliza CQS EVK
 Reuse: eliza/Qualcomm/Eliza-CQS-EVK	adsp	eliza/Qualcomm/Eliza-MTP
 Reuse: eliza/Qualcomm/Eliza-CQS-EVK	cdsp	eliza/Qualcomm/Eliza-MTP
 
+# ELIZA CQS EVK UFS
+Machine: eliza/Qualcomm/Eliza-CQS-EVK-UFS	Qualcomm Technologies, Inc. Eliza CQS EVK (UFS)
+Reuse: eliza/Qualcomm/Eliza-CQS-EVK-UFS	adsp	eliza/Qualcomm/Eliza-MTP
+Reuse: eliza/Qualcomm/Eliza-CQS-EVK-UFS	cdsp	eliza/Qualcomm/Eliza-MTP
+
+# ELIZA CQS EVK eMMC
+Machine: eliza/Qualcomm/Eliza-CQS-EVK-eMMC	Qualcomm Technologies, Inc. Eliza CQS EVK (eMMC)
+Reuse: eliza/Qualcomm/Eliza-CQS-EVK-eMMC	adsp	eliza/Qualcomm/Eliza-MTP
+Reuse: eliza/Qualcomm/Eliza-CQS-EVK-eMMC	cdsp	eliza/Qualcomm/Eliza-MTP
+
 # ELIZA MTP
 Machine: eliza/Qualcomm/Eliza-MTP	Qualcomm Technologies, Inc. Eliza MTP
 Install: eliza/Qualcomm/Eliza-MTP	adsp	LPAIDSP.HT.1.2.c2-00080-PAKALA-1
