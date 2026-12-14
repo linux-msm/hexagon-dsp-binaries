@@ -20,6 +20,8 @@ Install: apq8096/Qualcomm/db820c	adsp	ADSP.8996.2.7.1-00138
 
 # ELIZA CQS EVK
 Machine: eliza/Qualcomm/Eliza-CQS-EVK	Qualcomm Technologies, Inc. Eliza CQS EVK
+Machine: eliza/Qualcomm/Eliza-CQS-EVK	Qualcomm Technologies, Inc. Eliza CQS EVK (UFS)
+Machine: eliza/Qualcomm/Eliza-CQS-EVK	Qualcomm Technologies, Inc. Eliza CQS EVK (eMMC)
 Reuse: eliza/Qualcomm/Eliza-CQS-EVK	adsp	eliza/Qualcomm/Eliza-MTP
 Reuse: eliza/Qualcomm/Eliza-CQS-EVK	cdsp	eliza/Qualcomm/Eliza-MTP
 
