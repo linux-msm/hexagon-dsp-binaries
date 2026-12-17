@@ -135,6 +135,7 @@ Origin: https://softwarecenter.qualcomm.com/nexus/generic/software/chip/qualcomm
 
 Dir: qcs615/Qualcomm/QCS615-RIDE/ADSP.VT.5.2.c6-00073-SM6150-1
 Dir: qcs615/Qualcomm/QCS615-RIDE/ADSP.VT.5.2.c6-00095-SM6150-8
+Dir: qcs615/Qualcomm/QCS615-RIDE/ADSP.VT.5.2.c6-00105-SM6150-2
 Device: Qualcomm Technologies, Inc. QCS615 Ride
 Licence: LICENSE.qcom-2
 Status: Redistributable

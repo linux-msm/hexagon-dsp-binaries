@@ -95,7 +95,7 @@ Machine: qcs615/Qualcomm/QCS615-RIDE	Qualcomm QCS615 IQ 615 EVK
 Machine: qcs615/Qualcomm/QCS615-RIDE	Qualcomm Technologies, Inc. QCS615 Ride (IQ-615 Beta EVK)
 Arch: qcs615/Qualcomm/QCS615-RIDE	adsp	v66
 Arch: qcs615/Qualcomm/QCS615-RIDE	cdsp	v66
-Install: qcs615/Qualcomm/QCS615-RIDE	adsp	ADSP.VT.5.2.c6-00095-SM6150-8
+Install: qcs615/Qualcomm/QCS615-RIDE	adsp	ADSP.VT.5.2.c6-00105-SM6150-2
 Install: qcs615/Qualcomm/QCS615-RIDE	cdsp	CDSP.VT.2.2.c4-00019-SM6150-1
 
 # QCS615 Talos Lyra EVK
